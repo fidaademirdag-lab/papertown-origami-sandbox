@@ -1,0 +1,9 @@
+.godot/
+ai_config.local.json
+qa_shots/
+*.log
+export_presets.cfg
+*.exe
+*.pck
+*.zip
+
