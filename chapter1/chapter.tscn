@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/chapter.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/interior_preview.gd" id="2"]
+
+[node name="FoldedValley" type="Node3D"]
+script = ExtResource("1")
+
+[node name="InteriorPreview" type="Node3D" parent="."]
+position = Vector3(-0.8, 1.7, 14.83)
+script = ExtResource("2")
+

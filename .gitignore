@@ -6,4 +6,5 @@ export_presets.cfg
 *.exe
 *.pck
 *.zip
+*.lnk
 

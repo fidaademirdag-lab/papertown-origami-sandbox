@@ -1,0 +1,11 @@
+[
+  {"file":"01_Origami_Loveseat_Sofa.glb",     "xyz":[0.669,0.018,16.074],  "yaw":-1.625},
+  {"file":"02_Origami_Jeanneret_Armchair.glb","xyz":[-2.52,0.018,16.38],   "yaw":1.98},
+  {"file":"03_Origami_Loft_Single_Bed.glb",   "xyz":[-3.335,2.62,13.524],  "yaw":1.5707963267948966},
+  {"file":"04_Origami_Nightstand_Cubby.glb",  "xyz":[-4.12,2.62,14.82],    "yaw":1.5707963267948966},
+  {"file":"05_Origami_Writing_Desk_Set.glb",  "xyz":[0.615,0,12.79],       "yaw":0},
+  {"file":"06_Origami_Sliding_Bookcase.glb",  "xyz":[2.046,0,13.47],       "yaw":0},
+  {"file":"07_Origami_Standing_Mirror.glb",   "xyz":[4.175,0.72,12.72],    "yaw":-1.3},
+  {"file":"08_Origami_Cardstock_Fireplace.glb","xyz":[-1.15,0,12.434],    "yaw":0},
+  {"file":"09_Origami_Coffee_Table.glb",      "xyz":[-0.65,0.018,15.976],  "yaw":0}
+]
