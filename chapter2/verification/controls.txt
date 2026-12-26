@@ -1,0 +1,60 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3090 Ti
+
+TOWN_V4C meshes=848 town ramps=9 + 5 flights | step occluders=22 | bell pivot=(1.15, 23.8, -38.28)
+TOWER_IVY trunks=56 forks=158 buds=48
+MOVEMENT res://assets/chloe_v2/Chloe_Movement_v2.glb 106 bones ["Chloe_Crouch_Fwd", "Chloe_Crouch_Idle", "Chloe_Crouch_Pick_Place", "Chloe_Downstairs", "Chloe_Idle", "Chloe_Jog", "Chloe_Jump_Air", "Chloe_Jump_Full", "Chloe_Jump_Land", "Chloe_Jump_Start", "Chloe_Run", "Chloe_Upstairs", "Chloe_Walk", "Chloe_Walk_Carry"]
+V2 CloudRig 55 interaction actions
+CHLOE_V2 | 1.600 m | 106 bones | 14 move clips | 5 aux skins
+CH2_READY | PLAY_CHLOE | 4.7.2 | C:/Users/A/AppData/Roaming/牧月纸镇/Chapter2_V4D/
+PASS 1 floor has no origami action 
+PASS 2 manual opens illustrated frog page 
+PASS 3 carried river paper 
+PASS 4 E at desk opens origami stage 
+PASS 5 black and green use same desk 
+PASS 6 cancel preserves both sheets 
+PASS 7 read manual at desk 
+PASS 8 resume sheet 
+PASS 9 blank sheet can't grant frog 
+PASS 10 drag corner with actual mouse input 1
+PASS 11 undo a crease 0
+PASS 12 fold 1 1
+PASS 13 fold 2 2
+PASS 14 fold 3 3
+PASS 15 Space turns only the chosen sheet into a frog 
+PASS 16 aimed free green jump (9.708696, 10.60349, -38.02923)
+PASS 17 same takeoff, alternate landing on the stowed stair (15.60862, 10.60349, -36.75)
+PASS 18 air steering can miss the loft (14.10694, 7.653491, -36.0279)
+PASS 19 green frog preview leaves takeoff to the player 
+PASS 20 jump from alley onto the live span without a black frog (6.62188, 10.74261, -39.02631)
+PASS 21 walk across with no black frog (4.296303, 10.81697, -39.28603)
+PASS 22 return on foot (8.313267, 10.65053, -38.55182)
+PASS 23 no vertical climb without black frog 
+PASS 24 release W to hang (7.562526, 12.73821, -38.74703)
+PASS 25 S slides down (7.535328, 12.22888, -38.7594)
+PASS 26 release branch with E 
+PASS 27 tower bookmark carries a hearth sheet 
+PASS 28 right button cancels aim 
+PASS 29 wall intercepts preview Col_T02_Tower_West | 整面封墙
+PASS 30 mouse down launches with no drag or release 
+PASS 31 miss leaves knot intact, swallow reusable 
+PASS 32 F raises, F release does not shoot 
+PASS 33 contact before click 
+PASS 34 tap follows the preview 
+PASS 35 second click does not duplicate the swallow 
+PASS 36 view remains steady during firelight 
+PASS 37 first knot burned 
+PASS 38 lamp opens stair 0.13
+PASS 39 closed lamp at threshold waits for feet to clear (-0.91, 10.81473, -35.82)
+PASS 40 lamp off regrows braid 3.40372499999999
+PASS 41 turn back on, knots remain burned 
+PASS 42 restore closed state 
+PASS 43 Flight3 seen from shoulder [(4.839705, 15.4494, -38.00422), (4.627037, 14.94595, -40.04173), "Knot"]
+PASS 44 Flight3 ignited on contact 
+PASS 45 BellBack seen from shoulder [(0.092344, 22.24937, -39.96874), (1.00183, 22.87529, -39.11942), "Knot"]
+PASS 46 BellBack ignited on contact 
+PASS 47 a closed shortcut never disables the bell 
+PASS 48 harvest with F collects the leaf manual as with E 
+PASS 49 lotus recipe 
+PASS 50 lotus consumed exactly one of two 
+CONTROLS TOTAL 50 FAIL []

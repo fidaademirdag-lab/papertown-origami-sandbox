@@ -1,0 +1,121 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+TOWN_V4C meshes=848 town ramps=9 + 5 flights | step occluders=22 | bell pivot=(1.15, 23.8, -38.28)
+TOWER_IVY trunks=56 forks=158 buds=48
+MOVEMENT res://assets/chloe_v2/Chloe_Movement_v2.glb 106 bones ["Chloe_Crouch_Fwd", "Chloe_Crouch_Idle", "Chloe_Crouch_Pick_Place", "Chloe_Downstairs", "Chloe_Idle", "Chloe_Jog", "Chloe_Jump_Air", "Chloe_Jump_Full", "Chloe_Jump_Land", "Chloe_Jump_Start", "Chloe_Run", "Chloe_Upstairs", "Chloe_Walk", "Chloe_Walk_Carry"]
+V2 CloudRig 55 interaction actions
+CHLOE_V2 | 1.600 m | 106 bones | 14 move clips | 5 aux skins
+CH2 V4E | 60 Hz | CharacterBody3D | route from spawn | Godot 4.7.2-stable (official)
+CH2_READY | PLAY_CHLOE | 4.7.2 | C:/Users/A/AppData/Roaming/牧月纸镇/Chapter2_V4D/
+BEAT 1 | 守夜人的灯 | (-1.19, 2.616333, 16.5)
+PASS 001  gate spawn  (-1.19, 2.60075, 16.5)
+PASS 002  rig, height, clips  [1.60000002384186, 106, 14]
+PASS 003  GLB ramps, visual risers, hidden preview, yoke  
+PASS 004  no static swinging collider  
+PASS 005  action watch  (-1.19, 2.60075, 16.5)
+PASS 006  gate slope to fountain  (-2.703869, 5.103488, -2.832288)
+PASS 007  H_C02 covers low tower  Col_H_C02_广场北侧中屋_墙体:<StaticBody3D#155524798581>
+PASS 008  upper belfry above roofs  
+PASS 009  flanking stair ascent  (0.090595, 7.601478, -29.19867)
+BEAT 2 | 塔心上升 | (0.103609, 7.603484, -29.19926)
+PASS 010  unlit tower has no leaf or ring  
+PASS 011  Flight1 blocked before shutter  
+PASS 012  no bridge, no open door during fog  
+PASS 013  received lamp only once  
+PASS 014  action launch  (-0.780619, 7.600983, -37.78657)
+PASS 015  ripe leaf after fog clears  
+PASS 016  six shaft layers cleared by sky light  6
+PASS 017  alley grows out only after clearing the shaft  [0.0, 1.0]
+PASS 018  lantern passes circular opening; first stair still blocked  (0.242954, 23.85946, -38.63987)
+PASS 019  action leaf  (-0.799538, 7.601442, -36.80397)
+BEAT 3 | 两种纸蛙 | (10.1235, 7.601484, -33.44818)
+PASS 020  branch opens oak door, stair stowed  
+PASS 021  action frog  (14.04974, 7.651492, -39.82772)
+PASS 022  action hearth  (10.98507, 7.651455, -38.95713)
+PASS 023  action fold_green  (12.04105, 7.651494, -39.55372)
+PASS 024  action fold_black  (12.05425, 7.650278, -39.56115)
+PASS 025  heel and physics jump  (9.78535, 10.60181, -38.00647)
+PASS 026  walked to east arch  (4.365495, 10.83835, -39.29699)
+PASS 027  cross-alley walkable span  
+BEAT 4 | 借火归塔 | (4.363212, 10.83654, -39.29744)
+PASS 028  action blueprint  (3.085956, 10.80147, -39.94332)
+PASS 029  action branch  (6.58993, 10.74184, -38.86583)
+PASS 030  no roof pickup, hearth stock unchanged  
+PASS 031  action return  (9.75, 16.20895, -38.04)
+PASS 032  action fold_fire  (3.082551, 10.80149, -39.94298)
+PASS 033  action Flight2  (-0.949824, 10.80144, -37.4434)
+PASS 034  action shutter  (-0.894995, 10.82718, -36.90361)
+PASS 035  one fireplace sheet folded, climb optional  
+PASS 036  lamp ray opened downstairs  0.0
+PASS 037  before bell descend on normal stairs  (4.176243, 7.621866, -34.88823)
+PASS 038  before bell continuous return up  (-0.823751, 10.80146, -34.89001)
+BEAT 5 | 敲响晨钟 | (-0.832998, 10.80115, -34.89001)
+PASS 039  Flight2 to eastern balcony  (4.692835, 14.0015, -39.18494)
+PASS 040  action Flight3  (4.691886, 14.00131, -39.19669)
+PASS 041  Flight3 and west gallery  (-1.030999, 17.20151, -34.93613)
+PASS 042  5 exterior treads  (1.322552, 18.20147, -34.89866)
+PASS 043  south door, 13 interior treads and north exit  (1.349915, 20.8014, -40.33101)
+PASS 044  action pull  (3.123829, 20.80143, -38.27183)
+PASS 045  blocked trial, no progress reset  
+PASS 046  bronze mesh blocks frontal swallow  Bell
+PASS 047  action BellBack  (0.052204, 20.80149, -40.28257)
+PASS 048  action pull  (3.124102, 20.80145, -38.27497)
+PASS 049  dawn and both pivots swing  [0.49487617611885, 0.69920909404755]
+PASS 050  sunlit black stems  [0.0, 0.03142074859765]
+PASS 051  true porch shade  [Col_C01_13_Front_Porch_Awning:<StaticBody3D#165071035054>, 1.0]
+PASS 052  green vines unchanged  
+PASS 053  unlocked return in sun  ["MorningSunlightStrong", "Tower2F_WallLamp"]
+BEAT 6 | 醒来的后院 | (3.122392, 20.8035, -38.26456)
+PASS 054  walk down 4B, 4A, 3, 2 and 1  (4.162857, 7.632921, -34.88829)
+PASS 055  action villager  (3.282032, 10.20149, -49.05256)
+PASS 056  action mark  (-6.499793, 10.20144, -50.81822)
+BEAT 7 | 课桌下的动静 | (-6.503934, 10.20349, -50.82706)
+PASS 057  Mark, exterior steps, closed door collider  
+PASS 058  action front  (-8.209949, 11.20122, -56.64089)
+PASS 059  inside hollow classroom with six desks  (-6.929077, 11.23344, -60.53753)
+PASS 060  unobstructed front opening  
+PASS 061  action dog  (-6.92208, 11.23307, -60.54214)
+PASS 062  action rear  (1.345809, 11.23344, -64.88664)
+PASS 063  Corner emerged with snack bag  
+PASS 064  exit rear corridor under stone arch  (5.737891, 11.20143, -65.10818)
+PASS 065  action footprint  (5.745814, 11.20103, -65.10883)
+PASS 066  follow heel, back gate and BackPath  (5.279252, 15.21147, -83.24889)
+PASS 067  ambient water wheel moving  
+BEAT 8 | 把影子接起来 | (5.272552, 15.21121, -83.25623)
+PASS 068  stops at natural leaf shadow edge  [0.31364803605676, (5.26, 15.287, -87.41135)]
+PASS 069  natural shade collider  Col_Canal_天然示范叶:<StaticBody3D#274122945211>
+PASS 070  broken span has no floor  
+PASS 071  action harvest  (2.429112, 15.21142, -83.68008)
+PASS 072  action fold_lotus  (2.42192, 15.21352, -83.68382)
+PASS 073  action soak  (2.42192, 15.21352, -83.68382)
+PASS 074  action fold_lotus  (2.42192, 15.21352, -83.68382)
+PASS 075  action soak  (2.42192, 15.21352, -83.68382)
+PASS 076  two folded, soaked leaves expanded to 2.4x  
+PASS 077  action place  (9.105542, 16.0515, -83.47501)
+PASS 078  Q / R from stand  1
+PASS 079  Q / R from stand  1
+PASS 080  far shade alone still leaves a sunlit gap  0.31189751256558
+PASS 081  action retrieve  (9.12139, 16.05039, -83.4773)
+PASS 082  action place  (7.307553, 15.27144, -84.28728)
+PASS 083  action turn  (7.312794, 15.27351, -84.29681)
+PASS 084  action turn  (7.312794, 15.27351, -84.29681)
+PASS 085  near shadow grows only to middle  0.75145288807572
+PASS 086  water recovery retains paper and stand  (5.26, 15.30617, -83.27369)
+PASS 087  action place  (9.107731, 16.05149, -83.47541)
+PASS 088  full physical bridge after shade  0.9942370015165
+PASS 089  continuous sampled shadow  ["Col_Canal_天然示范叶", "LowShadeOccluder", "HighShadeOccluder"]
+PASS 090  walkable vine fills the real gap  
+PASS 091  action retrieve  (9.122394, 16.05023, -83.47749)
+PASS 092  remove far shade, bridge recoils  0.75837767904463
+PASS 093  action place  (9.122394, 16.05023, -83.47749)
+PASS 094  launched at canal tip  Col_CanalBridge_对岸木桥面
+PASS 095  personal fire ray recoils bridge but preserves green  0.82191048518575
+BEAT 9 | 通往后山 | (5.258572, 15.27352, -85.63468)
+PASS 096  walk to mountain shore  (5.967707, 15.23144, -93.32035)
+PASS 097  one deliberate water fall, no other rescue  1
+PASS 098  action finish  (5.972097, 15.23106, -93.32736)
+PASS 099  chapter JSON exists and parses  E:/牧月纸镇/第二章试玩_V4E钟楼浓雾/verification/qa_finished.json
+PASS 100  snapshot preserves story and usable light paper  
+PASS 101  continuous walk distance and physics ticks  [376.388455014643, 10727]
+RESULT | assertions=101 | failed=0 | walk=376.39m | physics_ticks=10800
+ALL_CH2_V4E_ASSERTIONS_PASSED

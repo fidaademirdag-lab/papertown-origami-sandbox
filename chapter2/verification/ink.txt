@@ -1,0 +1,40 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3090 Ti
+
+TOWN_V4C meshes=848 town ramps=9 + 5 flights | step occluders=22 | bell pivot=(1.15, 23.8, -38.28)
+TOWER_IVY trunks=56 forks=158 buds=48
+MOVEMENT res://assets/chloe_v2/Chloe_Movement_v2.glb 106 bones ["Chloe_Crouch_Fwd", "Chloe_Crouch_Idle", "Chloe_Crouch_Pick_Place", "Chloe_Downstairs", "Chloe_Idle", "Chloe_Jog", "Chloe_Jump_Air", "Chloe_Jump_Full", "Chloe_Jump_Land", "Chloe_Jump_Start", "Chloe_Run", "Chloe_Upstairs", "Chloe_Walk", "Chloe_Walk_Carry"]
+V2 CloudRig 55 interaction actions
+CHLOE_V2 | 1.600 m | 106 bones | 14 move clips | 5 aux skins
+TWINS_START watch=true position=(4.65, 7.63, -31.05)
+CH2_READY | PLAY_CHLOE | 4.7.2 | C:/Users/A/AppData/Roaming/牧月纸镇/Chapter2_V4D/
+INK 1 PASS no forced hints on arrival
+SHOT arrival 0 at (5.814287, 8.780302, -26.70482)
+INK 2 PASS T close, no caption
+SHOT closed 0 at (5.814287, 8.780297, -26.70482)
+INK 3 PASS no answer on empty E, F, select
+INK 4 PASS G requests visual guide only
+SHOT looking_up 0 at (5.135788, 7.718131, -29.95039)
+SHOT street 0 at (6.3, 9.2, -27.05)
+SHOT hill 0 at (9.4, 14.31, -53.1)
+SHOT vista 0 at (12.6, 21.32, -16.7)
+INK 5 PASS hand lamp cannot clear mist or open cottage
+INK 6 PASS uncollected page
+SHOT sealed 0 at (5.135788, 7.718131, -29.95039)
+INK 7 PASS local verb only
+INK 8 PASS no floating clue before launch
+SHOT socket 0 at (0.884138, 9.005772, -36.26387)
+INK 9 PASS lantern recipe
+INK 10 PASS T removed when lantern launches
+INK 11 PASS no pickup while lifting
+SHOT lifting 0 at (5.48, 12.75, -28.0)
+SHOT midway 0 at (5.48, 14.15, -28.0)
+INK 12 PASS six probes clear, no fog remains
+INK 13 PASS only clear air reveals the leaf
+INK 14 PASS latch with no caption
+SHOT revealed 0 at (5.135449, 7.718789, -29.95116)
+SHOT clear 0 at (6.3, 9.2, -27.05)
+INK 15 PASS restart restores volume
+INK 16 PASS cleared save remains clear
+INK 17 PASS existing courtyard save loads
+INK RESULT 17 failures []

@@ -1,0 +1,78 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.325 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3090 Ti
+
+TOWN_V4C meshes=848 town ramps=9 + 5 flights | step occluders=22 | bell pivot=(1.15, 23.8, -38.28)
+TOWER_IVY trunks=56 forks=158 buds=48
+MOVEMENT res://assets/chloe_v2/Chloe_Movement_v2.glb 106 bones ["Chloe_Crouch_Fwd", "Chloe_Crouch_Idle", "Chloe_Crouch_Pick_Place", "Chloe_Downstairs", "Chloe_Idle", "Chloe_Jog", "Chloe_Jump_Air", "Chloe_Jump_Full", "Chloe_Jump_Land", "Chloe_Jump_Start", "Chloe_Run", "Chloe_Upstairs", "Chloe_Walk", "Chloe_Walk_Carry"]
+V2 CloudRig 55 interaction actions
+CHLOE_V2 | 1.600 m | 106 bones | 14 move clips | 5 aux skins
+CH2_READY | PLAY_CHLOE | 4.7.2 | C:/Users/A/AppData/Roaming/牧月纸镇/Chapter2_V4D/
+PASS 1 starts with a sheet, no frog pattern 
+PASS 2 dark arch empty 
+PASS 3 separate automatic fold button 
+PASS 4 lantern started 
+PASS 5 lantern folded all creases and handed over exactly once [3, ["lantern"]]
+PASS 6 lantern automatic grade 
+PASS 7 no leaf at ignition 
+PASS 8 empty river handoff leaves a spare 
+PASS 9 bare desk does not give manual or show leftover frog 
+PASS 10 chapter one original 01_Origami_Loveseat_Sofa 
+PASS 11 chapter one original 05_Origami_Writing_Desk_Set 
+PASS 12 chapter one original 06_Origami_Sliding_Bookcase 
+PASS 13 chapter one original 08_Origami_Cardstock_Fireplace 
+PASS 14 old bench and hearth retired 
+PASS 15 paper planter has cuff, sleeve and soil 
+PASS 16 one leaf picked, potted vine stays 
+PASS 17 real fireplace before blueprint 
+PASS 18 three live flame folds come out of fireplace 
+PASS 19 warm sheet carried after taking fire 
+PASS 20 repeatable hearth, no blueprint needed 
+PASS 21 take manual from shelf 
+PASS 22 green recipe available, fire locked 
+PASS 23 one manual fold on green 
+PASS 24 separate automatic fold button 
+PASS 25 green_frog started 
+PASS 26 green_frog folded all creases and handed over exactly once [3, ["lantern", "green_frog"]]
+PASS 27 green_frog automatic grade 
+PASS 28 green_frog equipped immediately 
+PASS 29 green_frog leaves table 
+PASS 30 green_frog stays at Chloe's side (-0.606339, 0.018297, 0.027905)
+PASS 31 frog within camera after handoff 
+PASS 32 black sheet next 
+PASS 33 frog started 
+PASS 34 frog folded all creases and handed over exactly once [3, ["lantern", "green_frog", "frog"]]
+PASS 35 frog automatic grade 
+PASS 36 frog equipped immediately 
+PASS 37 frog leaves table 
+PASS 38 frog stays at Chloe's side (-0.606339, 0.018297, 0.027905)
+PASS 39 click green slot for 3D frog and short hint 
+PASS 40 save restores stock and only selected form 
+PASS 41 chimney gives no sheet 
+PASS 42 tower manual still required 
+PASS 43 separate automatic fold button 
+PASS 44 cancel mid-auto before handover keeps both sheets 
+PASS 45 separate automatic fold button 
+PASS 46 plane started 
+PASS 47 plane folded all creases and handed over exactly once [3, ["lantern", "green_frog", "frog", "plane"]]
+PASS 48 plane automatic grade 
+PASS 49 plane equipped immediately 
+PASS 50 plane leaves table 
+PASS 51 plane stays at Chloe's side (0.578286, 1.340659, 0.467262)
+PASS 52 equipped swallow has luminous paper facets 
+PASS 53 vermilion stamp cleared 
+PASS 54 one sheet consumed and swallow circles 
+PASS 55 click 4 re-equips bird 
+PASS 56 only one swallow in aim mode 
+PASS 57 held swallow has luminous paper facets 
+PASS 58 one swallow in flight 
+PASS 59 flying swallow has luminous paper facets 
+PASS 60 returns after ignition 
+PASS 61 restocking never replaces swallow 
+PASS 62 separate automatic fold button 
+PASS 63 lotus_pad started 
+PASS 64 lotus_pad folded all creases and handed over exactly once [3, ["lantern", "green_frog", "frog", "plane", "lotus_pad"]]
+PASS 65 lotus_pad automatic grade 
+PASS 66 exactly one lotus sheet used 
+PASS 67 existing cottage checkpoint loads with manual progress 
+PASS 68 old checkpoint restores only missing pickups 
+HOME TOTAL 68 FAIL [] frames 2059

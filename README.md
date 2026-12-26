@@ -2,12 +2,14 @@
 
 ## 仓库工程目录
 
-仓库包含三组独立的 Godot 4.7.2（Forward+）工程，克隆后可直接用 Godot 4.7.2 打开对应目录下的 `project.godot`：
+仓库包含五组独立的 Godot 4.7.2（Forward+）工程，克隆后可直接用 Godot 4.7.2 打开对应目录下的 `project.godot`：
 
 | 目录 | 内容 | 入口与说明 |
 | --- | --- | --- |
 | `./`（根目录） | 自由折纸灵魂工坊 V2 | `project.godot` / `启动自由折纸工坊.bat`（详见下文） |
 | `chapter1/` | 第一章：草稿纸屋与掀河渡溪原型 | `chapter1/project.godot` / `chapter1/启动第一章试玩.bat`（支持 `-- start=1..4` 跳转起点，详见 `chapter1/00_第一章原型试玩与实验机制说明.md`） |
+| `chapter2/` | 第二章：晨钟与半月鞋印（V4E 钟楼浓雾） | `chapter2/project.godot` 及三个快捷入口 `.bat`（全镇 / `-- --twins` 双楼浓雾 / `-- --cottage` 矮屋折纸台）；含钟楼浓雾散雾、矮屋发光火纸与手折/自动折台、绿蛙预瞄跳、黑蛙攀藤、火燕瞄准发射与跟随镜头、章节存档衔接及实机验收视频，详见 `chapter2/V4E试玩说明.md` |
+| `mechanics/origami_vine/` | 零建模程序化折纸藤蔓组件（可独立复用） | `mechanics/origami_vine/project.godot` / `启动试玩.bat`；含 `OrigamiVine`（`PATH_GUIDED` / `SURFACE_CREEP` 避光寻路与螺旋卷曲）、`StrongLightSource` 与 `origami_vine.gdshader`，详见 `mechanics/origami_vine/README.md` |
 | `level_demos/` | 关卡 demo 测试（4 关） | `01_夜间藤桥`、`2-1_岩隙升降架`、`2-2_侧岩旋叶架`、`03_水车断桥`（每关目录内含 `project.godot`、`启动试玩.bat`、`实机预览/` 与解法说明，总说明见 `level_demos/00_试玩说明.txt`） |
 
 ---

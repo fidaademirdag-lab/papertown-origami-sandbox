@@ -1,0 +1,597 @@
+{
+  "bank": "far",
+  "beat": 9.0,
+  "bell_rung": true,
+  "blueprints": [
+    "值夜灯",
+    "孔明灯",
+    "纸蛙",
+    "火燕",
+    "荷叶"
+  ],
+  "burned_knots": {
+    "BellBack": true,
+    "Flight2": true,
+    "Flight3": true
+  },
+  "canal_shades": [
+    {
+      "angle": 0.0,
+      "degrees": 0.0,
+      "id": "Low",
+      "paper": "reed_1",
+      "position": [
+        5.309999942779541,
+        17.31999969482422,
+        -85.62999725341797
+      ]
+    },
+    {
+      "angle": 0.0,
+      "degrees": 0.0,
+      "id": "High",
+      "paper": "reed_2",
+      "position": [
+        5.343999862670898,
+        18.610000610351563,
+        -85.63999938964844
+      ]
+    }
+  ],
+  "chapter": 2.0,
+  "chapter_next": 3.0,
+  "clapper_free": true,
+  "complete": true,
+  "daytime": true,
+  "elapsed": 178.18333333336727,
+  "facing": -3.700901508331299,
+  "fire_sheets": 0.0,
+  "flags": {
+    "back": true,
+    "bank": true,
+    "bf": true,
+    "blueprint": true,
+    "burned_BellBack": true,
+    "burned_Flight2": true,
+    "burned_Flight3": true,
+    "chimney": true,
+    "complete": true,
+    "cross": true,
+    "dawn": true,
+    "dog": true,
+    "far": true,
+    "footprint": true,
+    "frog": true,
+    "front": true,
+    "gf": true,
+    "green": true,
+    "harvest": true,
+    "heel": true,
+    "home": true,
+    "inside": true,
+    "launched": true,
+    "leaf": true,
+    "light": true,
+    "loft": true,
+    "lotus": true,
+    "mark": true,
+    "mid": true,
+    "plaza": true,
+    "rear": true,
+    "river_source": "standalone",
+    "shaft": true,
+    "shutter": true,
+    "soaked": true,
+    "swallow": true,
+    "touched_shutter": true,
+    "tried": true,
+    "used_stand": true,
+    "villager": true,
+    "watch": true,
+    "yard": true
+  },
+  "format": "ch2_v14",
+  "lamp_spent": true,
+  "paper_inventory": {
+    "green": "绿纸蛙",
+    "ink": "黑纸蛙",
+    "night": "孔明灯（已放飞）",
+    "reed_1": "近处支架",
+    "reed_2": "高台支架",
+    "warm": "火燕"
+  },
+  "position": [
+    5.972096920013428,
+    15.23106288909912,
+    -93.32736206054688
+  ],
+  "respawn": [
+    5.21999979019165,
+    15.31999969482422,
+    -92.30999755859376
+  ],
+  "school_dog_found": true,
+  "selected_tool": 4.0,
+  "soaked_total": 2.0,
+  "tower_shaft_cleared": true,
+  "version": 14.0,
+  "vines": {
+    "Vine_CanalBridge": {
+      "curl": 0.0,
+      "length": 7.126735210418701,
+      "lit": false,
+      "ratio": 1.0,
+      "tip": [
+        5.260000228881836,
+        15.286999702453612,
+        -91.0250015258789
+      ]
+    },
+    "Vine_CanalGreen": {
+      "curl": 0.0,
+      "length": 2.391467571258545,
+      "lit": false,
+      "ratio": 1.0,
+      "tip": [
+        1.865565299987793,
+        16.856124877929688,
+        -84.59053039550781
+      ]
+    },
+    "Vine_ChimneyBranch": {
+      "curl": 1.0,
+      "length": 0.28,
+      "lit": true,
+      "ratio": 0.0,
+      "tip": [
+        6.5300068855285645,
+        10.996068000793455,
+        -38.8635368347168
+      ]
+    },
+    "Vine_CottageGreen": {
+      "curl": 0.0,
+      "length": 1.400816559791565,
+      "lit": false,
+      "ratio": 1.0,
+      "tip": [
+        13.41579246520996,
+        9.172049522399902,
+        -35.01526641845703
+      ]
+    },
+    "Vine_CrossAlley": {
+      "curl": 1.0,
+      "length": 0.28,
+      "lit": true,
+      "ratio": 0.0,
+      "tip": [
+        4.63515043258667,
+        10.843722343444824,
+        -39.252933502197266
+      ]
+    },
+    "Vine_Flight1": {
+      "curl": 1.0,
+      "length": 0.13,
+      "lit": true,
+      "ratio": 0.0,
+      "tip": [
+        -1.4549174308776855,
+        11.150507926940918,
+        -35.832157135009766
+      ]
+    },
+    "Vine_LowLeaf": {
+      "curl": 0.45,
+      "length": 1.1588968297729494,
+      "lit": false,
+      "ratio": 0.6517971321467501,
+      "tip": [
+        -1.5207281112670898,
+        8.27782154083252,
+        -36.1523551940918
+      ]
+    },
+    "Vine_SouthTip": {
+      "curl": 1.0,
+      "length": 0.28,
+      "lit": true,
+      "ratio": 0.0,
+      "tip": [
+        -1.3780171871185305,
+        11.11626148223877,
+        -35.362022399902344
+      ]
+    },
+    "Vine_ThroughLatch": {
+      "curl": 1.0,
+      "length": 0.085,
+      "lit": true,
+      "ratio": 0.0,
+      "tip": [
+        8.04833984375,
+        10.710813522338867,
+        -38.58860778808594
+      ]
+    },
+    "Vine_TowerCreep": {
+      "curl": 0.45,
+      "length": 0.4586871306152231,
+      "lit": false,
+      "ratio": 0.03142074859764823,
+      "tip": [
+        3.895364284515381,
+        7.781055450439453,
+        -35.61292266845703
+      ]
+    },
+    "Vine_UnderPorchEave": {
+      "curl": 0.0,
+      "length": 2.181840658187866,
+      "lit": false,
+      "ratio": 1.0,
+      "tip": [
+        13.246173858642578,
+        10.053409576416016,
+        -34.03641128540039
+      ]
+    }
+  },
+  "wall_ivy": {
+    "Ink_Apron": [
+      0.085,
+      1.0
+    ],
+    "Ink_Apron_b0": [
+      0.085,
+      0.0
+    ],
+    "Ink_Apron_b1": [
+      0.085,
+      0.0
+    ],
+    "Ink_ClockRoot": [
+      12.346377349965849,
+      0.45
+    ],
+    "Ink_ClockRoot_b1": [
+      0.085,
+      1.0
+    ],
+    "Ink_ClockRoot_b2": [
+      0.085,
+      1.0
+    ],
+    "Ink_ClockRoot_b3": [
+      0.085,
+      1.0
+    ],
+    "Ink_ClockRoot_b4": [
+      0.085,
+      1.0
+    ],
+    "Ink_ClockRoot_b6": [
+      1.8625691712804369,
+      0.45
+    ],
+    "Ink_ClockRoot_b7": [
+      0.085,
+      0.0
+    ],
+    "Ink_ClockRoot_b8": [
+      0.085,
+      0.0
+    ],
+    "Ink_Drip03": [
+      0.6279305337857659,
+      0.45
+    ],
+    "Ink_Drip05": [
+      0.35387318235832077,
+      0.45
+    ],
+    "Ink_Drip06": [
+      0.6227078473071845,
+      0.45
+    ],
+    "Ink_EastEaves_b0": [
+      0.085,
+      1.0
+    ],
+    "Ink_EastEaves_b1": [
+      0.085,
+      1.0
+    ],
+    "Ink_EastEaves_b2": [
+      0.085,
+      1.0
+    ],
+    "Ink_EastEaves_b3": [
+      0.085,
+      1.0
+    ],
+    "Ink_EastEaves_b4": [
+      0.085,
+      1.0
+    ],
+    "Ink_EastNorth": [
+      7.215467784515959,
+      0.45
+    ],
+    "Ink_EastNorth_b4": [
+      0.085,
+      0.0
+    ],
+    "Ink_EastNorth_b5": [
+      0.085,
+      0.0
+    ],
+    "Ink_EastNorth_b6": [
+      0.085,
+      0.0
+    ],
+    "Ink_EastSouth_b0": [
+      0.085,
+      1.0
+    ],
+    "Ink_EastSouth_b1": [
+      0.085,
+      1.0
+    ],
+    "Ink_EastSouth_b2": [
+      0.085,
+      1.0
+    ],
+    "Ink_EastSouth_b4": [
+      1.7558840565973153,
+      0.45
+    ],
+    "Ink_EastWrap": [
+      0.085,
+      1.0
+    ],
+    "Ink_Fascia": [
+      1.7330599905385935,
+      0.45
+    ],
+    "Ink_GlassLip": [
+      1.6001927349532712,
+      0.45
+    ],
+    "Ink_LintelRun": [
+      0.085,
+      1.0
+    ],
+    "Ink_LintelRun_b0": [
+      0.085,
+      0.0
+    ],
+    "Ink_LintelRun_b1": [
+      0.085,
+      0.0
+    ],
+    "Ink_LintelRun_b2": [
+      0.085,
+      0.0
+    ],
+    "Ink_LintelRun_b3": [
+      0.085,
+      0.0
+    ],
+    "Ink_LintelRun_b4": [
+      0.085,
+      0.0
+    ],
+    "Ink_OuterCoping": [
+      0.09942944959438152,
+      0.45
+    ],
+    "Ink_OuterCoping_b0": [
+      0.085,
+      0.0
+    ],
+    "Ink_OuterCoping_b1": [
+      0.085,
+      0.0
+    ],
+    "Ink_OuterCoping_b2": [
+      0.085,
+      0.0
+    ],
+    "Ink_PillarBud0": [
+      0.085,
+      1.0
+    ],
+    "Ink_PillarBud1": [
+      0.085,
+      1.0
+    ],
+    "Ink_RootVault": [
+      4.099359041096088,
+      0.45
+    ],
+    "Ink_RootVault_b0": [
+      0.085,
+      1.0
+    ],
+    "Ink_RootVault_b1": [
+      0.5583497564502075,
+      0.45
+    ],
+    "Ink_RootVault_b2": [
+      0.085,
+      0.0
+    ],
+    "Ink_RootVault_b3": [
+      0.085,
+      0.0
+    ],
+    "Ink_RootVault_b4": [
+      0.085,
+      0.0
+    ],
+    "Ink_RootVault_b5": [
+      0.085,
+      0.0
+    ],
+    "Ink_RoundWindow": [
+      0.085,
+      1.0
+    ],
+    "Ink_RoundWindow_b0": [
+      0.085,
+      0.0
+    ],
+    "Ink_RoundWindow_b1": [
+      0.085,
+      0.0
+    ],
+    "Ink_RoundWindow_b2": [
+      0.085,
+      0.0
+    ],
+    "Ink_RoundWindow_b3": [
+      0.085,
+      0.0
+    ],
+    "Ink_SideLoop": [
+      2.982328055860808,
+      0.45
+    ],
+    "Ink_SideLoop_b0": [
+      0.085,
+      1.0
+    ],
+    "Ink_SideLoop_b1": [
+      0.085,
+      0.0
+    ],
+    "Ink_SideLoop_b2": [
+      0.085,
+      0.0
+    ],
+    "Ink_SideLoop_b3": [
+      0.085,
+      0.0
+    ],
+    "Ink_SillRoot": [
+      4.172236455585257,
+      0.45
+    ],
+    "Ink_SillRoot_b0": [
+      0.085,
+      1.0
+    ],
+    "Ink_SillRoot_b2": [
+      0.3726645038876176,
+      0.45
+    ],
+    "Ink_SillRoot_b3": [
+      0.085,
+      0.0
+    ],
+    "Ink_SouthArch_b0": [
+      0.085,
+      1.0
+    ],
+    "Ink_SouthArch_b1": [
+      0.085,
+      1.0
+    ],
+    "Ink_SouthArch_b2": [
+      0.085,
+      1.0
+    ],
+    "Ink_SouthArch_b3": [
+      0.085,
+      1.0
+    ],
+    "Ink_SouthDiagonal": [
+      0.085,
+      1.0
+    ],
+    "Ink_SouthDiagonal_b0": [
+      0.085,
+      0.0
+    ],
+    "Ink_SouthDiagonal_b1": [
+      0.085,
+      0.0
+    ],
+    "Ink_SouthDiagonal_b2": [
+      0.085,
+      0.0
+    ],
+    "Ink_SouthDiagonal_b3": [
+      0.085,
+      0.0
+    ],
+    "Ink_SouthDiagonal_b4": [
+      0.085,
+      0.0
+    ],
+    "Ink_SouthDiagonal_b5": [
+      0.085,
+      0.0
+    ],
+    "Ink_SouthWell_b0": [
+      1.8792607518918705,
+      0.45
+    ],
+    "Ink_VaultLink": [
+      0.5812524325093276,
+      0.45
+    ],
+    "Ink_WestFall": [
+      4.238407919321216,
+      0.45
+    ],
+    "Ink_WestFall_b2": [
+      0.085,
+      0.0
+    ],
+    "Ink_WestFall_b3": [
+      0.085,
+      0.0
+    ],
+    "Ink_WestSpire_b0": [
+      2.209468801223629,
+      0.45
+    ],
+    "Ink_WestSpire_b2": [
+      0.085,
+      1.0
+    ],
+    "Ink_WestSpire_b3": [
+      2.414522353454091,
+      0.45
+    ],
+    "Ink_WestSpire_b5": [
+      0.9117193255103812,
+      0.45
+    ],
+    "Ink_WesternTangle": [
+      2.8309870932701307,
+      0.45
+    ],
+    "Ink_WesternTangle_b0": [
+      1.8324179220542751,
+      0.45
+    ],
+    "Ink_WesternTangle_b1": [
+      0.6024038025,
+      0.45
+    ],
+    "Ink_WesternTangle_b2": [
+      0.085,
+      0.0
+    ],
+    "Ink_WesternTangle_b3": [
+      0.085,
+      0.0
+    ],
+    "_growing": true
+  },
+  "wall_lamp_shutter": true
+}

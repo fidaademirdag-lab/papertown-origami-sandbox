@@ -1,0 +1,3 @@
+06_启动Godot4.7第二章V4E全镇试玩.bat | exit=0 | ready=True
+07_从双楼前开始_V4E钟楼浓雾试玩.bat | exit=0 | ready=True
+08_从矮屋开始_V4E说明书与折纸台试玩.bat | exit=0 | ready=True

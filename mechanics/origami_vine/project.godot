@@ -1,0 +1,36 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="牧月纸镇 - 程序化折纸藤蔓组件"
+config/description="零建模程序化折纸藤蔓组件：支持 Path3D 精准路径与表面自动避光爬行、阿基米德螺旋卷曲、遇光退缩与手工纸纤维着色。"
+run/main_scene="res://scenes/OrigamiVineShowcase.tscn"
+config/features=PackedStringArray("4.7", "Forward Plus")
+
+[display]
+
+window/size/viewport_width=1440
+window/size/viewport_height=860
+
+[layer_names]
+
+3d_physics/layer_1="WorldSurface"
+3d_physics/layer_2="LightOccluder"
+3d_physics/layer_3="DraggableHandle"
+3d_physics/layer_4="VineBridge"
+
+[rendering]
+
+anti_aliasing/quality/msaa_3d=2
+lights_and_shadows/directional_shadow/size=4096
+lights_and_shadows/positional_shadow/atlas_size=4096
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=3
+lights_and_shadows/positional_shadow/soft_shadow_filter_quality=3
